@@ -1,0 +1,5 @@
+//Cria uma pasta dotnet para rodar o código
+dotnet new console -n <nome da pasta>
+
+//roda o código (Tem que dar cd na pasta do código)
+dotnet run

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Analise-de-vogais-em-Palavra/1.0.0": {
+        "runtime": {
+          "Analise-de-vogais-em-Palavra.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Analise-de-vogais-em-Palavra/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

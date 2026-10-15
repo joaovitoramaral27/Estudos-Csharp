@@ -1,0 +1,15 @@
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\bin\Debug\net10.0\Analise-de-vogais-em-Palavra.exe
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\bin\Debug\net10.0\Analise-de-vogais-em-Palavra.deps.json
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\bin\Debug\net10.0\Analise-de-vogais-em-Palavra.runtimeconfig.json
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\bin\Debug\net10.0\Analise-de-vogais-em-Palavra.dll
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\bin\Debug\net10.0\Analise-de-vogais-em-Palavra.pdb
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.AssemblyInfoInputs.cache
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.AssemblyInfo.cs
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.csproj.CoreCompileInputs.cache
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.sourcelink.json
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.dll
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\refint\Analise-de-vogais-em-Palavra.dll
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.pdb
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\Analise-de-vogais-em-Palavra.genruntimeconfig.cache
+D:\Estudos-Csharp\Analise-vogais-em-Palavra\obj\Debug\net10.0\ref\Analise-de-vogais-em-Palavra.dll
