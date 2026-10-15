@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Decomposição-Soma-de-digitos/1.0.0": {
+        "runtime": {
+          "Decomposição-Soma-de-digitos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Decomposição-Soma-de-digitos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

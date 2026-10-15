@@ -1,0 +1,15 @@
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\bin\Debug\net10.0\Decomposição-Soma-de-digitos.exe
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\bin\Debug\net10.0\Decomposição-Soma-de-digitos.deps.json
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\bin\Debug\net10.0\Decomposição-Soma-de-digitos.runtimeconfig.json
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\bin\Debug\net10.0\Decomposição-Soma-de-digitos.dll
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\bin\Debug\net10.0\Decomposição-Soma-de-digitos.pdb
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.AssemblyInfoInputs.cache
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.AssemblyInfo.cs
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.csproj.CoreCompileInputs.cache
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.sourcelink.json
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.dll
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\refint\Decomposição-Soma-de-digitos.dll
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.pdb
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\Decomposição-Soma-de-digitos.genruntimeconfig.cache
+D:\Estudos-Csharp\Decomposição-Soma-de-digitos\obj\Debug\net10.0\ref\Decomposição-Soma-de-digitos.dll
