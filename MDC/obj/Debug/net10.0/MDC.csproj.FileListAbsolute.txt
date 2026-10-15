@@ -1,0 +1,15 @@
+D:\Estudos-Csharp\MDC\bin\Debug\net10.0\MDC.exe
+D:\Estudos-Csharp\MDC\bin\Debug\net10.0\MDC.deps.json
+D:\Estudos-Csharp\MDC\bin\Debug\net10.0\MDC.runtimeconfig.json
+D:\Estudos-Csharp\MDC\bin\Debug\net10.0\MDC.dll
+D:\Estudos-Csharp\MDC\bin\Debug\net10.0\MDC.pdb
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.AssemblyInfoInputs.cache
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.AssemblyInfo.cs
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.csproj.CoreCompileInputs.cache
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.sourcelink.json
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.dll
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\refint\MDC.dll
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.pdb
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\MDC.genruntimeconfig.cache
+D:\Estudos-Csharp\MDC\obj\Debug\net10.0\ref\MDC.dll
